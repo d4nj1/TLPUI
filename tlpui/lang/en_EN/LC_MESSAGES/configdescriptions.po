@@ -1,8 +1,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
-"POT-Creation-Date: 2026-04-05 18:10+0200\n"
-"PO-Revision-Date: 2026-04-05 18:18+0200\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 16:09+0000\n"
+"PO-Revision-Date: 2026-12-02 17:39+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -10,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: _\n"
@@ -27,12 +28,13 @@ msgstr "Enable/disable TLP"
 #: configschema.yaml.h:3
 msgid "TLP_DISABLE_DEFAULTS__ID_DESCRIPTION"
 msgstr ""
-"Set to 1 to deactivate all intrinsic defaults of TLP. This means that\n"
-"TLP only applies settings that have been explicitly activated i.e.\n"
-"parameters without a leading '#'.\n"
+"Set to 1 to disable almost all TLP defaults. TLP then applies only settings\n"
+"that have been explicitly activated, i.e. parameters without a leading '#'.\n"
 "Notes:\n"
 "- Helpful if one wants to use only selected features of TLP\n"
-"- After activation, use tlp-stat -c to display your effective configuration"
+"- After activation, use tlp-stat -c to display your effective configuration\n"
+"- Defaults for TLP_ENABLE, TLP_WARN_LEVEL, TLP_AUTO_SWITCH and\n"
+"  TLP_PROFILE_AC/BAT are not disabled"
 
 #: configschema.yaml.h:4
 msgid "TLP_WARN_LEVEL__ID_DESCRIPTION"
@@ -59,15 +61,13 @@ msgstr ""
 #: configschema.yaml.h:6
 msgid "TLP_AUTO_SWITCH__ID_DESCRIPTION"
 msgstr ""
-"Control automatic switching of the power profile when connecting or "
-"removing\n"
-"the charger, when booting the system or when executing 'tlp start':\n"
-"0=disabled - never switch, use TLP_DEFAULT_MODE if configured\n"
-"1=auto - always switch, select performance on AC and\n"
-"balanced on battery power.\n"
-"2=smart - do not switch if the following profiles were active previously:\n"
-"power-saver or balanced on AC resp.\n"
-"power-saver or performance on battery power.\n"
+"Control automatic TLP profile switching when connecting or removing the\n"
+"charger, at boot or when running 'tlp start':\n"
+"0=disabled - never switch; use TLP_PROFILE_DEFAULT if configured\n"
+"1=auto - always switch to TLP_PROFILE_AC on AC and TLP_PROFILE_BAT on\n"
+"battery power\n"
+"2=smart - skip switching if the profile was manually changed from the\n"
+"previous power source's default profile (TLP_PROFILE_AC/BAT)\n"
 "Note: the same applies if the charger was connected/removed during suspend"
 
 #: configschema.yaml.h:7
@@ -76,8 +76,8 @@ msgstr ""
 "TLP profile to use when automatic switching is disabled\n"
 "(TLP_AUTO_SWITCH=0) or no power supply is detected:\n"
 "PRF=performance, BAL=balanced, SAV=power-saver.\n"
-"Note: legacy values AC and BAT continue to work. They are mapped to PRF and "
-"BAL, respectively"
+"Note: legacy values AC and BAT continue to work. They are mapped to PRF and BAL, "
+"respectively"
 
 #: configschema.yaml.h:8
 msgid "TLP_DEFAULT_MODE__ID_DESCRIPTION"
@@ -96,10 +96,9 @@ msgstr ""
 #: configschema.yaml.h:10
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
-"Power supply classes to ignore when determining operation mode: AC, USB, "
-"BAT.\n"
+"Power supply classes to ignore when determining the TLP profile: AC, USB, BAT.\n"
 "Separate multiple classes with spaces.\n"
-"Note: try on laptops where operation mode AC/BAT is incorrectly detected"
+"Note: try on laptops where the AC/battery power source is detected incorrectly"
 
 #: configschema.yaml.h:11
 msgid "Audio__CATEGORY_TITLE"
@@ -117,7 +116,7 @@ msgstr ""
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Disable controller too (HDA only): Y/N.\n"
-"Note: effective only when SOUND_POWER_SAVE_ON_AC/BAT is activated"
+"Note: effective only when SOUND_POWER_SAVE_ON_PRF/BAL/SAV is activated"
 
 #: configschema.yaml.h:14
 msgid "Disks__CATEGORY_TITLE"
@@ -126,9 +125,9 @@ msgstr "Disks"
 #: configschema.yaml.h:15
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
-"Seconds laptop mode has to wait after the disk goes idle before doing a "
-"sync.\n"
-"Non-zero value enables, zero disables laptop mode"
+"Seconds laptop mode has to wait after the disk goes idle before doing a sync.\n"
+"Non-zero value enables, zero disables laptop mode. Ignored starting with kernel "
+"7.0"
 
 #: configschema.yaml.h:16
 msgid "MAX_LOST_WORK_SECS__GROUP_DESCRIPTION"
@@ -137,19 +136,16 @@ msgstr "Dirty page values (timeouts in secs)"
 #: configschema.yaml.h:17
 msgid "DISK_DEVICES__ID_DESCRIPTION"
 msgstr ""
-"Define disk devices on which the following DISK/AHCI_RUNTIME parameters "
-"act.\n"
+"Define disk devices on which the following DISK/AHCI_RUNTIME parameters act.\n"
 "Separate multiple devices with spaces.\n"
 "Devices can be specified by disk ID also (lookup with: tlp diskid)"
 
 #: configschema.yaml.h:18
 msgid "DISK_APM_LEVEL__GROUP_DESCRIPTION"
 msgstr ""
-"Hard disk advanced power management level: 1..254, 255 (max saving, min, "
-"off)\n"
+"Hard disk advanced power management level: 1..254, 255 (max saving, min, off)\n"
 "Levels 1..127 may spin down the disk; 255 allowable on most drives.\n"
-"Separate values for multiple disks with spaces. Use the special value "
-"'keep'\n"
+"Separate values for multiple disks with spaces. Use the special value 'keep'\n"
 "to keep the hardware default for the particular disk"
 
 #: configschema.yaml.h:19
@@ -158,10 +154,10 @@ msgstr ""
 "Exclude disk classes from advanced power management (APM):\n"
 "- sata, ata, usb, ieee1394.\n"
 "Separate multiple classes with spaces.\n"
-"CAUTION: USB and IEEE1394 disks may fail to mount or data may get corrupted "
-"with APM enabled.\n"
-"Be careful and make sure you have backups of all affected media before "
-"removing 'usb' or 'ieee1394' from the denylist(!)"
+"CAUTION: USB and IEEE1394 disks may fail to mount or data may get corrupted with "
+"APM enabled.\n"
+"Be careful and make sure you have backups of all affected media before removing "
+"'usb' or 'ieee1394' from the denylist(!)"
 
 #: configschema.yaml.h:20
 msgid "DISK_SPINDOWN_TIMEOUT__GROUP_DESCRIPTION"
@@ -175,15 +171,18 @@ msgstr ""
 #: configschema.yaml.h:21
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
-"Select io scheduler for the disk devices: noop/deadline/cfq (Default: cfq)\n"
-"Separate values for multiple devices with spaces"
+"Select the I/O scheduler for each disk. Multi-queue schedulers: mq-deadline "
+"(recommended), none, kyber, bfq. Single-queue schedulers: deadline "
+"(recommended), cfq, bfq, noop.\n"
+"Separate values for multiple disks with spaces. Use 'keep' to retain the kernel "
+"default"
 
 #: configschema.yaml.h:22
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "AHCI link power management (ALPM) for SATA disks:\n"
 "- min_power, med_power_with_dipm(*), medium_power, max_performance.\n"
-"(*) Kernel 4.15 (or newer) required, then recommended.\n"
+"(*) recommended.\n"
 "Multiple values separated with spaces are tried sequentially until success"
 
 #: configschema.yaml.h:23
@@ -206,8 +205,8 @@ msgstr ""
 "Runtime Power Management for NVMe, SATA, ATA and USB disks as well as SATA "
 "ports:\n"
 "- on=disable, auto=enable.\n"
-"Note: SATA controllers are PCIe bus devices and handled by RUNTIME_PM "
-"further down"
+"Note: SATA controllers are PCIe bus devices and handled by RUNTIME_PM further "
+"down"
 
 #: configschema.yaml.h:26
 msgid "AHCI_RUNTIME_PM_TIMEOUT__ID_DESCRIPTION"
@@ -217,8 +216,7 @@ msgstr "Seconds of inactivity before disk is suspended"
 msgid "BAY_POWEROFF__GROUP_DESCRIPTION"
 msgstr ""
 "Power off optical drive in UltraBay/MediaBay: 0=disable, 1=enable.\n"
-"Drive can be powered on again by releasing (and reinserting) the eject "
-"lever\n"
+"Drive can be powered on again by releasing (and reinserting) the eject lever\n"
 "or by pressing the disc eject button on newer models.\n"
 "Note: an UltraBay/MediaBay hard disk is never powered off"
 
@@ -235,14 +233,16 @@ msgid "INTEL_GPU_POWER_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Intel GPU power management.\n"
 "Select power profile for the Intel Xe GPU: base, power_saving.\n"
-"Note: requires xe driver"
+"Note: works with both i915 and xe drivers"
 
 #: configschema.yaml.h:31
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Set the min/max/turbo frequency for the Intel GPU.\n"
-"Possible values depend on your hardware. For available frequencies see\n"
-"the output of tlp-stat -g"
+"The i915 driver supports min, max and turbo (boost) frequencies; xe supports min "
+"and max only.\n"
+"Frequencies must be specified for all profiles. Use tlp-stat -p to check "
+"available frequencies"
 
 #: configschema.yaml.h:32
 msgid "RADEON_POWER_PROFILE__GROUP_DESCRIPTION"
@@ -299,7 +299,9 @@ msgstr ""
 
 #: configschema.yaml.h:41
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
-msgstr "Runtime Power Management for PCIe bus devices"
+msgstr ""
+"Autosuspend PCIe devices (Runtime Power Management):\n"
+"on=disable, auto=enable"
 
 #: configschema.yaml.h:42
 msgid "RUNTIME_PM_BLACKLIST__ID_DESCRIPTION"
@@ -358,19 +360,16 @@ msgstr ""
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Select a CPU frequency scaling governor.\n"
-"Intel processor with intel_pstate driver:\n"
+"Intel CPUs with intel_pstate, or AMD CPUs with amd-pstate in active mode:\n"
 "- performance, powersave(*).\n"
-"Intel processor with intel_cpufreq driver (aka intel_pstate passive mode):\n"
-"- conservative, ondemand, userspace, powersave, performance, schedutil(*).\n"
-"Intel and other processor brands with acpi-cpufreq driver:\n"
-"- conservative, ondemand(*), userspace, powersave, performance, "
-"schedutil(*).\n"
+"Intel CPUs with intel_pstate in passive mode (intel_cpufreq), AMD CPUs with\n"
+"amd-pstate in passive or guided mode, and CPUs using acpi-cpufreq:\n"
+"- conservative, ondemand(*), userspace, powersave, performance, schedutil(*).\n"
 "Use tlp-stat -p to show the active driver and available governors.\n"
 "Important:\n"
 "- Governors marked (*) above are power efficient for *almost all* workloads\n"
-"- and therefore kernel and most distributions have chosen them as defaults.\n"
-"- You should have done your research about advantages/disadvantages *before* "
-"changing the governor"
+"  and therefore kernel and most distributions have chosen them as defaults.\n"
+"- Research the advantages and disadvantages before changing the governor"
 
 #: configschema.yaml.h:50
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
@@ -379,23 +378,22 @@ msgstr ""
 "Possible values depend on your CPU. For available frequencies see\n"
 "the output of tlp-stat -p.\n"
 "Notes:\n"
-"- Min/max frequencies must always be specified for both AC *and* BAT\n"
-"- Not recommended for use with the intel_pstate scaling driver, use CPU_MIN/"
-"MAX_PERF_ON_AC/BAT instead"
+"- Min/max frequencies must always be specified for all profiles\n"
+"- Not recommended for use with intel_pstate; use CPU_MIN/MAX_PERF_ON_PRF/BAL/SAV "
+"instead"
 
 #: configschema.yaml.h:51
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
-"Set Intel CPU energy/performance policies HWP.EPP and EPB:\n"
+"Set CPU energy/performance policies EPP and EPB:\n"
 "- performance, balance_performance, default, balance_power, power.\n"
 "Values are given in order of increasing power saving.\n"
 "Notes:\n"
-"- HWP.EPP: requires kernel 4.10, intel_pstate scaling driver and Intel Core "
-"i 6th gen. or newer CPU\n"
-"- EPB: requires kernel 5.2 or module msr and x86_energy_perf_policy from "
-"linux-tools, intel_pstate or intel_cpufreq scaling driver and Intel Core i "
-"2nd gen. or newer CPU\n"
-"- When HWP.EPP is available, EPB is not set"
+"- Intel EPP: Intel Core i 6th gen. or newer with intel_pstate\n"
+"- Intel EPB: Intel Core i 2nd gen. or newer with intel_pstate\n"
+"- EPP and EPB are mutually exclusive; TLP applies only the available feature\n"
+"- AMD EPP: Zen 2 or newer with amd-pstate in active mode (amd-pstate-epp), "
+"kernel 6.3 or newer"
 
 #: configschema.yaml.h:52
 msgid "CPU_PERF__GROUP_DESCRIPTION"
@@ -403,13 +401,13 @@ msgstr ""
 "Set Intel CPU P-state performance: 0..100 (%).\n"
 "Limit the max/min P-state to control the power dissipation of the CPU.\n"
 "Values are stated as a percentage of the available performance.\n"
-"Requires intel_pstate or intel_cpufreq driver and Intel Core i 2nd gen. or\n"
-"newer CPU"
+"Requires Intel Core i 2nd gen. or newer with the intel_pstate driver"
 
 #: configschema.yaml.h:53
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
-"Set the CPU \"turbo boost\" (Intel) or \"turbo core\" (AMD) feature:\n"
+"Set the CPU \"turbo boost\" (Intel) or \"core performance boost\" (AMD) "
+"feature:\n"
 "- 0=disable, 1=allow.\n"
 "Note: a value of 1 does *not* activate boosting, it just allows it"
 
@@ -418,8 +416,8 @@ msgid "CPU_HWP_DYN_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Set the Intel CPU HWP dynamic boost feature:\n"
 "- 0=disable, 1=enable.\n"
-"Requires intel_pstate scaling driver in 'active' mode and Intel Core i 6th "
-"gen. or newer CPU"
+"Requires intel_pstate scaling driver in 'active' mode and Intel Core i 6th gen. "
+"or newer CPU"
 
 #: configschema.yaml.h:55
 msgid "SCHED_POWERSAVE__GROUP_DESCRIPTION"
@@ -444,25 +442,24 @@ msgstr ""
 #: configschema.yaml.h:58
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
-"Select platform profile:\n"
+"Select the ACPI platform profile:\n"
 "- performance, balanced, low-power.\n"
-"Controls system operating characteristics around power/performance levels,\n"
-"thermal and fan speed. Values are given in order of increasing power "
-"saving.\n"
-"Note: check the output of tlp-stat -p to determine availability on your "
-"hardware and additional profiles such as: balanced-performance, quiet, cool"
+"Controls system power/performance, thermals and fan speed through vendor "
+"firmware. Values are ordered by increasing power saving.\n"
+"Multiple space-separated profiles are tried in order until one succeeds. Check "
+"tlp-stat -p for available profiles; defaults cover common profiles"
 
 #: configschema.yaml.h:59
 msgid "MEM_SLEEP__GROUP_DESCRIPTION"
 msgstr ""
 "System suspend mode:\n"
 "s2idle: Idle standby - a pure software, light-weight, system sleep state\n"
-"deep: Suspend to RAM - the whole system is put into a low-power state, "
-"except for memory, usually resulting in higher savings than s2idle\n"
+"deep: Suspend to RAM - the whole system is put into a low-power state, except "
+"for memory, usually resulting in higher savings than s2idle\n"
 "CAUTION: changing suspend mode may lead to system instability and even data "
 "loss. As for the availability of different modes on your system, check the "
-"output of tlp-stat -s. If unsure, stick with the system default by not "
-"enabling this"
+"output of tlp-stat -s. If unsure, stick with the system default by not enabling "
+"this"
 
 #: configschema.yaml.h:60
 msgid "Radio__CATEGORY_TITLE"
@@ -473,8 +470,8 @@ msgid "RESTORE_DEVICE_STATE_ON_STARTUP__ID_DESCRIPTION"
 msgstr ""
 "Restore radio device state (Bluetooth, WiFi, WWAN) from previous shutdown on "
 "system startup.\n"
-"Note: The parameters DEVICES_TO_DISABLE/ENABLE_ON_STARTUP/SHUTDOWN are "
-"ignored when this is enabled"
+"Note: The parameters DEVICES_TO_DISABLE/ENABLE_ON_STARTUP/SHUTDOWN are ignored "
+"when this is enabled"
 
 #: configschema.yaml.h:62
 msgid "DEVICES_TO_DISABLE_ON_STARTUP__ID_DESCRIPTION"
@@ -485,92 +482,104 @@ msgid "DEVICES_TO_ENABLE_ON_STARTUP__ID_DESCRIPTION"
 msgstr "Radio devices to enable on startup: bluetooth wifi wwan"
 
 #: configschema.yaml.h:64
+msgid "DEVICES_ON_PRF__GROUP_DESCRIPTION"
+msgstr "Radio device settings for the performance profile"
+
+#: configschema.yaml.h:65
+msgid "DEVICES_ON_BAL__GROUP_DESCRIPTION"
+msgstr "Radio device settings for the balanced profile"
+
+#: configschema.yaml.h:66
+msgid "DEVICES_ON_SAV__GROUP_DESCRIPTION"
+msgstr "Radio device settings for the power-saver profile"
+
+#: configschema.yaml.h:67
 msgid "DEVICES_TO_DISABLE_ON_SHUTDOWN__ID_DESCRIPTION"
 msgstr ""
 "Radio devices to disable on shutdown: bluetooth wifi wwan\n"
 "(workaround for devices that are blocking shutdown)"
 
-#: configschema.yaml.h:65
+#: configschema.yaml.h:68
 msgid "DEVICES_TO_ENABLE_ON_SHUTDOWN__ID_DESCRIPTION"
 msgstr ""
 "Radio devices to enable on shutdown: bluetooth wifi wwan\n"
 "(to prevent other operating systems from missing radios)"
 
-#: configschema.yaml.h:66
+#: configschema.yaml.h:69
 msgid "DEVICES_TO_ENABLE_ON_AC__ID_DESCRIPTION"
 msgstr "Radio devices to enable on AC: bluetooth, wifi, wwan"
 
-#: configschema.yaml.h:67
+#: configschema.yaml.h:70
 msgid "DEVICES_TO_DISABLE_ON_BAT__ID_DESCRIPTION"
 msgstr "Radio devices to disable on battery: bluetooth, wifi, wwan"
 
-#: configschema.yaml.h:68
+#: configschema.yaml.h:71
 msgid "DEVICES_TO_DISABLE_ON_BAT_NOT_IN_USE__ID_DESCRIPTION"
 msgstr ""
 "Radio devices to disable on battery when not in use (not connected):\n"
 "bluetooth, wifi, wwan"
 
-#: configschema.yaml.h:69
+#: configschema.yaml.h:72
 msgid "Radio Device Wizard__CATEGORY_TITLE"
 msgstr "Radio Device Wizard"
 
-#: configschema.yaml.h:70
+#: configschema.yaml.h:73
 msgid "DEVICES_TO_DISABLE_ON_CONNECT__GROUP_DESCRIPTION"
 msgstr "Radio devices to disable on connect"
 
-#: configschema.yaml.h:71
+#: configschema.yaml.h:74
 msgid "DEVICES_TO_ENABLE_ON_DISCONNECT__GROUP_DESCRIPTION"
 msgstr "Radio devices to enable on disconnect"
 
-#: configschema.yaml.h:72
+#: configschema.yaml.h:75
 msgid "DEVICES_ON_DOCK__GROUP_DESCRIPTION"
 msgstr "Radio devices to enable/disable when docked"
 
-#: configschema.yaml.h:73
+#: configschema.yaml.h:76
 msgid "DEVICES_ON_UNDOCK__GROUP_DESCRIPTION"
 msgstr "Radio devices to enable/disable when undocked"
 
-#: configschema.yaml.h:74
+#: configschema.yaml.h:77
 msgid "USB__CATEGORY_TITLE"
 msgstr "USB"
 
-#: configschema.yaml.h:75
+#: configschema.yaml.h:78
 msgid "USB_AUTOSUSPEND__ID_DESCRIPTION"
 msgstr "USB autosuspend feature"
 
-#: configschema.yaml.h:76
+#: configschema.yaml.h:79
 msgid "USB_BLACKLIST__ID_DESCRIPTION"
 msgstr ""
 "Devices from the following list are excluded from autosuspend\n"
 "(separate with spaces). Use lsusb to get the ids.\n"
 "Note: input devices (usbhid) are excluded automatically"
 
-#: configschema.yaml.h:77
+#: configschema.yaml.h:80
 msgid "USB_BLACKLIST_BTUSB__ID_DESCRIPTION"
 msgstr "Bluetooth devices are excluded from USB autosuspend"
 
-#: configschema.yaml.h:78
+#: configschema.yaml.h:81
 msgid "USB_BLACKLIST_PHONE__ID_DESCRIPTION"
 msgstr "Phone devices are excluded from USB autosuspend"
 
-#: configschema.yaml.h:79
+#: configschema.yaml.h:82
 msgid "USB_BLACKLIST_PRINTER__ID_DESCRIPTION"
 msgstr "Printers are excluded from USB autosuspend"
 
-#: configschema.yaml.h:80
+#: configschema.yaml.h:83
 msgid "USB_BLACKLIST_WWAN__ID_DESCRIPTION"
 msgstr ""
 "WWAN devices are excluded from autosuspend.\n"
 "Note: works for ids 05c6:* 0bdb:* 1199:* only"
 
-#: configschema.yaml.h:81
+#: configschema.yaml.h:84
 msgid "USB_WHITELIST__ID_DESCRIPTION"
 msgstr ""
 "Include listed devices into autosuspend even if already excluded\n"
 "by the driver or WWAN blacklists above (separate with spaces).\n"
 "Use lsusb to get the ids"
 
-#: configschema.yaml.h:82
+#: configschema.yaml.h:85
 msgid "USB_DENYLIST__ID_DESCRIPTION"
 msgstr ""
 "Exclude listed devices from USB autosuspend (separate with spaces).\n"
@@ -578,67 +587,66 @@ msgstr ""
 "Note: input devices (usbhid) and libsane-supported scanners are excluded "
 "automatically"
 
-#: configschema.yaml.h:83
+#: configschema.yaml.h:86
 msgid "USB_EXCLUDE_AUDIO__ID_DESCRIPTION"
 msgstr ""
 "Exclude audio devices from USB autosuspend:\n"
 "- 0=do not exclude, 1=exclude"
 
-#: configschema.yaml.h:84
+#: configschema.yaml.h:87
 msgid "USB_EXCLUDE_BTUSB__ID_DESCRIPTION"
 msgstr ""
 "Exclude bluetooth devices from USB autosuspend:\n"
 "- 0=do not exclude, 1=exclude"
 
-#: configschema.yaml.h:85
+#: configschema.yaml.h:88
 msgid "USB_EXCLUDE_PHONE__ID_DESCRIPTION"
 msgstr ""
 "Exclude phone devices from USB autosuspend:\n"
 "- 0=do not exclude, 1=exclude (enable charging)"
 
-#: configschema.yaml.h:86
+#: configschema.yaml.h:89
 msgid "USB_EXCLUDE_PRINTER__ID_DESCRIPTION"
 msgstr ""
 "Exclude printers from USB autosuspend:\n"
 "- 0=do not exclude, 1=exclude"
 
-#: configschema.yaml.h:87
+#: configschema.yaml.h:90
 msgid "USB_EXCLUDE_WWAN__ID_DESCRIPTION"
 msgstr ""
 "Exclude WWAN devices from USB autosuspend:\n"
 "- 0=do not exclude, 1=exclude"
 
-#: configschema.yaml.h:88
+#: configschema.yaml.h:91
 msgid "USB_ALLOWLIST__ID_DESCRIPTION"
 msgstr ""
 "Allow USB autosuspend for listed devices even if already denylisted or\n"
 "excluded above (separate with spaces). Use lsusb to get the ids"
 
-#: configschema.yaml.h:89
+#: configschema.yaml.h:92
 msgid "USB_AUTOSUSPEND_DISABLE_ON_SHUTDOWN__ID_DESCRIPTION"
 msgstr ""
 "Set to disable autosuspend before shutdown / otherwise to do nothing\n"
 "(workaround for USB devices that cause shutdown problems)"
 
-#: configschema.yaml.h:90
+#: configschema.yaml.h:93
 msgid "ThinkPad Battery__CATEGORY_TITLE"
 msgstr "ThinkPad Battery"
 
-#: configschema.yaml.h:91
+#: configschema.yaml.h:94
 msgid "CHARGE_THRESH_BAT0__GROUP_DESCRIPTION"
 msgstr ""
 "Battery Care -- Charge thresholds\n"
 "Charging starts when the charge level is below the START_CHARGE_THRESH value "
 "when the charger is connected. It stops when the STOP_CHARGE_THRESH value is "
 "reached.\n"
-"Required hardware: Lenovo ThinkPads and select other laptop brands are "
-"driven via specific plugins, the actual support status is shown by tlp-stat "
-"-b.\n"
-"For more explanations and vendor specific details refer to https://"
-"linrunner.de/tlp/settings/battery.html\n"
+"Required hardware: Lenovo ThinkPads and select other laptop brands are driven "
+"via specific plugins, the actual support status is shown by tlp-stat -b.\n"
+"For more explanations and vendor specific details refer to https://linrunner.de/"
+"tlp/settings/battery.html\n"
 "Notes:\n"
-"- ThinkPads may require external kernel module(s), refer to the output of "
-"tlp-stat -b\n"
+"- ThinkPads may require external kernel module(s), refer to the output of tlp-"
+"stat -b\n"
 "- Vendor specific parameter value ranges are shown by tlp-stat -b\n"
 "- If your hardware supports a start *and* a stop threshold, you must specify "
 "both, otherwise TLP will refuse to apply the single threshold\n"
@@ -647,22 +655,22 @@ msgstr ""
 "BAT0: Primary / Main / Internal battery (values in %)\n"
 "Note: also use for batteries BATC, BATT and CMB0"
 
-#: configschema.yaml.h:92
+#: configschema.yaml.h:95
 msgid "CHARGE_THRESH_BAT1__GROUP_DESCRIPTION"
 msgstr "BAT1: Secondary / Ultrabay / Slice / Replaceable battery (values in %)"
 
-#: configschema.yaml.h:93
+#: configschema.yaml.h:96
 msgid "RESTORE_THRESHOLDS_ON_BAT__ID_DESCRIPTION"
 msgstr "Restore charge thresholds when AC is unplugged"
 
-#: configschema.yaml.h:94
+#: configschema.yaml.h:97
 msgid "NATACPI_ENABLE__ID_DESCRIPTION"
 msgstr "Control battery care drivers: 0=disable, 1=enable"
 
-#: configschema.yaml.h:95
+#: configschema.yaml.h:98
 msgid "TPACPI_ENABLE__ID_DESCRIPTION"
 msgstr "ThinkPad battery drivers: 0=disable, 1=enable"
 
-#: configschema.yaml.h:96
+#: configschema.yaml.h:99
 msgid "TPSMAPI_ENABLE__ID_DESCRIPTION"
 msgstr "ThinkPad battery drivers: 0=disable, 1=enable"
