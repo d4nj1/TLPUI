@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:06+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/ru/>\n"
 "Language: ru_RU\n"
@@ -62,6 +62,7 @@ msgstr ""
 "настроек работы от БАТАРЕИ при работе от СЕТИ"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Классы питания, которые следует игнорировать при определении режима работы: "
@@ -82,6 +83,7 @@ msgstr ""
 "для систем без PulseAudio может потребоваться установить значение 10"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Отключить контроллер Intel HDA.\n"
@@ -92,6 +94,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Дисковые устройства"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Время ожидания в секундах перед синхронизацией, после ухода в режим "
@@ -139,6 +142,7 @@ msgstr ""
 "(смотри 'man hdparm' для деталей)"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Выбрать планировщик ввода/вывода для дисковых устройств: noop/deadline/cfq "
@@ -146,6 +150,7 @@ msgstr ""
 "Отдельные значения для нескольких устройств с пробелами"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "AHCI link power management (ALPM) для SATA дисков:\n"
@@ -197,6 +202,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Графика"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Устанавливает min/max/turbo частоту для Intel GPU.\n"
@@ -258,6 +264,7 @@ msgstr ""
 "(*) сохраняет настройки ASPM по-умолчанию из BIOS (рекомендуется)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "Runtime Power Management для устройств шины PCI(e)"
 
@@ -322,6 +329,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Выберите процессорный регулятор частоты: ondemand/powersave/performance/ "
@@ -334,6 +342,7 @@ msgstr ""
 "что Вы делаете"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Установить мин/макс частоту доступную для процессорного регулятора.\n"
@@ -341,6 +350,7 @@ msgstr ""
 "Для доступных частот смотри tlp-stat вывод, раздела \"Процессор\""
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Установка политик энергопотребления/производительности CPU Intel HWP.EPP и "
@@ -356,6 +366,7 @@ msgstr ""
 "- Когда доступен HWP.EPP, EPB не устанавливается"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Установка производительность Intel P-state: 0..100 (%)\n"
@@ -365,6 +376,7 @@ msgstr ""
 "intel_pstate"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Устанавливает опции \"turbo boost\" (Intel) или \"turbo core\" (AMD):\n"
@@ -402,6 +414,7 @@ msgstr ""
 "что делаете"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Выбор профиля платформы:\n"
