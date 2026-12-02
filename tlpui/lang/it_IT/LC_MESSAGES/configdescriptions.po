@@ -278,7 +278,7 @@ msgstr ""
 msgid "RUNTIME_PM_DEVICE__GROUP_DESCRIPTION"
 msgstr ""
 "Abilita/disabilita permanentemente il Runtime PM per gli indirizzi dei dispositivi PCIe elencati (indipendentemente dalla fonte di alimentazione).\n"
-"Questo ha la priorità su tutte le precedenti impostazioni di Runtime PM.\n
+"Questo ha la priorità su tutte le precedenti impostazioni di Runtime PM.\n"
 "Separare più indirizzi con degli spazi.\n"
 "Utilizzare lspci per ottenere gli indirizzi (1a colonna)"
 

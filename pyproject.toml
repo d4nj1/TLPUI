@@ -19,16 +19,16 @@ generate-setup-file = true
 tlpui = "tlpui.__main__:main"
 
 [tool.poetry.dependencies]
-python = "^3.10.0"
-pygobject = "^3.46.0"
-pyyaml = "^6.0.1"
+python = "^3.11.0"
+pygobject = "^3.58.1"
+pyyaml = "^6.0.4"
 
 [tool.poetry.group.dev.dependencies]
-tox = "^4.12.1"
-pytest = "^7.4.4"
-pytest-cov = "^4.1.0"
-pylint = "^3.0.3"
-pycodestyle = "^2.11.1"
+tox = "^4.67.19"
+pytest = "^9.2.0"
+pytest-cov = "^7.1.0"
+pylint = "^4.1.5"
+pycodestyle = "^2.15.0"
 pydocstyle = "^6.3.0"
 
 [build-system]
