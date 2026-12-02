@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2023-12-24 13:45+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/hu/>\n"
 "Language: hu_HU\n"
@@ -52,6 +52,7 @@ msgstr ""
 "beállításokhoz AC-n"
 
 #: configschema.json.h:6
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Az üzemmód meghatározásakor figyelmen kívül hagyandó tápegységosztályok: AC, "
@@ -75,6 +76,7 @@ msgstr ""
 "A PulseAudio nélküli rendszerek 10-et igényelhetnek"
 
 #: configschema.json.h:9
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Vezérlő letiltása is (csak HDA): I/N.\n"
@@ -86,6 +88,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Lemezek"
 
 #: configschema.json.h:11
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "A másodperces laptop módnak várnia kell, miután a lemez tétlen lesz, mielőtt "
@@ -137,6 +140,7 @@ msgstr ""
 "(a részletekért lásd a „man hdparm” részt)"
 
 #: configschema.json.h:17
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Válassza ki az io ütemezőt a lemezeszközökhöz: noop/deadline/cfq "
@@ -144,6 +148,7 @@ msgstr ""
 "Több eszköz esetén különítse el az értékeket szóközökkel"
 
 #: configschema.json.h:18
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "AHCI link energiagazdálkodás (ALPM) SATA lemezekhez:\n"
@@ -208,6 +213,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Videokártya"
 
 #: configschema.json.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be az Intel GPU min/max/turbó frekvenciáját.\n"
@@ -261,6 +267,7 @@ msgstr ""
 "(*) megtartja a BIOS ASPM alapértelmezett beállításait (ajánlott)"
 
 #: configschema.json.h:36
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "Futásidejű energiagazdálkodás PCIe busz eszközökhöz"
 
@@ -330,6 +337,7 @@ msgstr ""
 "aktív, passzív, irányított"
 
 #: configschema.json.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Válasszon ki egy CPU-frekvencia-skálázási szabályozót.\n"
@@ -352,6 +360,7 @@ msgstr ""
 "megváltoztatja a szabályozót"
 
 #: configschema.json.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be a skálázási szabályozóhoz elérhető min/max frekvenciát.\n"
@@ -363,6 +372,7 @@ msgstr ""
 "helyette használja a CPU_MIN/MAX_PERF_ON_AC/BAT értéket"
 
 #: configschema.json.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be az Intel CPU energia/teljesítmény házirendjét HWP.EPP és EPB:\n"
@@ -386,6 +396,7 @@ msgstr ""
 "Megjegyzés: Intel Skylake vagy újabb CPU és kernel >= 4.10 szükséges"
 
 #: configschema.json.h:49
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Intel CPU P-állapot teljesítményének beállítása: 0..100 (%).\n"
@@ -397,6 +408,7 @@ msgstr ""
 "újabb CPU"
 
 #: configschema.json.h:50
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be a CPU „turbo boost” (Intel) vagy „turbo core” (AMD) funkciót:\n"
@@ -423,6 +435,7 @@ msgstr ""
 "off: energiát takarít meg, be: csak kernel hibakereséshez"
 
 #: configschema.json.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Platformprofil kiválasztása:\n"
