@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:04+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/fr/>\n"
 "Language: fr_FR\n"
@@ -67,6 +67,7 @@ msgstr ""
 "BAT pour que les réglages du mode BAT soient appliqués en mode AC"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Sources d'alimentation à ignorer lors de la détermination du mode : AC, USB, "
@@ -91,6 +92,7 @@ msgstr ""
 "les systèmes sans PulseAudio peuvent requérir une valeur de 10"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Désactiver aussi le contrôleur (pour HDA uniquement) : O/N.\n"
@@ -102,6 +104,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Disques"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Nombre de secondes que le mode 'ordinateur portable' doit respecter avant "
@@ -155,6 +158,7 @@ msgstr ""
 "(voir 'man hdparm' pour plus de détails)"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Sélection de l'ordonnanceur E/S pour les disques : noop/deadline/cfq (par "
@@ -163,6 +167,7 @@ msgstr ""
 "des espaces"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "Gestion de l'agressivité du lien de puissance (ALPM) pour les disques SATA à "
@@ -219,6 +224,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Graphisme"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Régler la fréquence min/max/turbo pour les puces graphiques Intel.\n"
@@ -283,6 +289,7 @@ msgstr ""
 "(*) maintient les réglages ASPM par défaut du BIOS (recommandé)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr ""
 "Gestion de l'alimentation du moteur d'exécution (Runtime Power Management) "
@@ -353,6 +360,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Sélectionne un gouverneur de mise à l'échelle de la fréquence du CPU.\n"
@@ -375,6 +383,7 @@ msgstr ""
 "inconvénients de cette manipulation"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Définit la fréquence min/max disponible pour le gouverneur de mise à "
@@ -389,6 +398,7 @@ msgstr ""
 "utiliser CPU_MIN/MAX_PERF_ON_AC/BAT à la place"
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Définit les règles du rapport puissance/performance du CPU Intel pour les "
@@ -409,6 +419,7 @@ msgstr ""
 "biais de performance énergétique (EPB)"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Définit le niveau de performance P-State du processeur Intel : 0..100 (%).\n"
@@ -421,6 +432,7 @@ msgstr ""
 "plus récent"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Régler la fonctionnalité \"turbo boost\" (Intel) ou \"turbo core\" (AMD) du "
@@ -461,6 +473,7 @@ msgstr ""
 "que vous faites (!)"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Sélectionne le profil de la plate-forme :\n"
