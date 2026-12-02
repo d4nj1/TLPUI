@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:07+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/tlpui/configdescriptions/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -60,6 +60,7 @@ msgstr ""
 "提示：配合使用 TLP_DEFAULT_MODE=BAT 在交流供电时使用 BAT 设定"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "确定操作模式时要忽略的电源类别：AC（交流供电），BAT（电池供电）。\n"
@@ -74,6 +75,7 @@ msgid "SOUND_POWER_SAVE__GROUP_DESCRIPTION"
 msgstr "为 Intel HDA、AC97 设备启用音频节能"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr "同时禁用控制器 (仅 HDA)"
 
@@ -82,6 +84,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "磁盘"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "笔记本模式在同步前、必须等待磁盘空闲后多久的秒数。\n"
@@ -126,12 +129,14 @@ msgstr ""
 "（详情参见 'man hdparm'）"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "为磁盘设备选择 I/O 调度器：noop/deadline/cfq（默认值：cfq）\n"
 "请使用空格分隔多个设备"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr "SATA 主动链路电源管理（ALPM）：min_power, medium_power, max_performance"
 
@@ -177,6 +182,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "显卡"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "设置 Intel GPU 的最小 / 最大 / Turbo 频率。\n"
@@ -232,6 +238,7 @@ msgid "PCIE_ASPM__GROUP_DESCRIPTION"
 msgstr "PCI Express 主动状态电源管理（PCIe ASPM）"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "PCI(e) 总线设备的运行时电源管理"
 
@@ -290,6 +297,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "选择一个 CPU 频率缩放调节器：ondemand / powersave / performance / "
@@ -301,6 +309,7 @@ msgstr ""
 "- ondemand 可以满足*几乎所有*的工作负载，你应该知道自己现在在做什么再操作"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "设置缩放调节器可用的最小 / 最大频率。\n"
@@ -308,6 +317,7 @@ msgstr ""
 "请参见 tlp-stat 输出的 \"Processor（处理器）\" 部分"
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "设置 Intel CPU 能源/性能策略 HWP.EPP 和 EPB：\n"
@@ -321,6 +331,7 @@ msgstr ""
 "- 当 HWP.EPP 可用时，不会设定 EPB"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "设置 Intel P-state 性能：0..100（％）\n"
@@ -329,6 +340,7 @@ msgstr ""
 "需要使用 intel_pstate 驱动程序的 Intel Core i 系列处理器"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "设置 CPU 的 \"turbo boost\" 功能。\n"
@@ -365,6 +377,7 @@ msgstr ""
 "注意：仅当完全了解自己在做什么时，才可以使用此选项"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Select platform profile:\n"
