@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:06+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/tr/>\n"
 "Language: tr_TR\n"
@@ -64,6 +64,7 @@ msgstr ""
 "İpucu: AC'de BAT ayarları için TLP DEFAULT_MODE = BAT ile birlikte kullanın"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Çalışma modunu belirlerken göz ardı edilecek güç kaynağı sınıfı: AC, BAT.\n"
@@ -84,6 +85,7 @@ msgstr ""
 "devre dışı bırakır"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "AÇIK - denetleyiciyi ses yongasıyla birlikte kapatın\n"
@@ -94,6 +96,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Disk"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Senkronizasyon yapmadan önce dizüstü bilgisayar modu, disk boşta kaldıktan "
@@ -146,6 +149,7 @@ msgstr ""
 "(ayrıntılar için bkz. 'man hdparm')"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Disk cihazları için io planlayıcı seçin: noop / deadline / cfq (Varsayılan: "
@@ -153,6 +157,7 @@ msgstr ""
 "Birden çok cihaz için değerleri boşluklarla ayırın"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "SATA agresif bağlantı güç yönetimi (ALPM): min_power, medium_power, "
@@ -203,6 +208,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Grafik"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Intel GPU için min / maks / turbo frekansını ayarlayın.\n"
@@ -260,6 +266,7 @@ msgid "PCIE_ASPM__GROUP_DESCRIPTION"
 msgstr "PCI Express Aktif Durum Güç Yönetimi (PCIe ASPM)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "PCI (e) veri yolu aygıtları için Çalışma Zamanı Güç Yönetimi"
 
@@ -319,6 +326,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Bir cpu frekansı ölçekleme düzenleyicisi seçin: ondemand / powersave / "
@@ -331,6 +339,7 @@ msgstr ""
 "bilmelisiniz"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Ölçeklendirme düzenleyicisi için mevcut minimum / maksimum frekansı "
@@ -339,6 +348,7 @@ msgstr ""
 "Mevcut frekanslar için tlp-stat çıkışı, \"İşlemci\" Bölümüne bakın"
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Intel CPU enerji / performans politikalarını belirleyin HWP.EPP ve EPB:\n"
@@ -352,6 +362,7 @@ msgstr ""
 "- HWP.EPP mevcut olduğunda, EPB ayarlanmamıştır"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Intel P durumu performansını ayarla: 0..100 (%)\n"
@@ -360,6 +371,7 @@ msgstr ""
 "İntel_pstate sürücüsüne sahip bir Intel Core i işlemci gerektirir"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Cpu \"turbo boost\" özelliğini ayarlayın.\n"
@@ -398,6 +410,7 @@ msgstr ""
 "DİKKAT: Bunu yalnızca ne yaptığınızı tam olarak anlıyorsanız kullanın"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Select platform profile:\n"
