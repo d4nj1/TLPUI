@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 14:59+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/de/>\n"
 "Language: de_DE\n"
@@ -66,6 +66,7 @@ msgstr ""
 "verwenden"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Stromversorgungs-Klassen, die bei der Bestimmung des Betriebsmodus ignoriert "
@@ -87,6 +88,7 @@ msgstr ""
 "Systeme ohne PulseAudio benötigen ggf. 10"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Controller ebenfalls deaktivieren (nur HDA): J/N.\n"
@@ -97,6 +99,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Festplatten"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Sekunden, die der Laptop-Modus wartet, nachdem die Festplatte inaktiv ist, "
@@ -147,12 +150,14 @@ msgstr ""
 "(siehe 'man hdparm' für Details)"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "I/O-Scheduler für Festplatten wählen: noop/deadline/cfq (Standard: cfq)\n"
 "Mehrere Werte für mehrere Geräte mit Leerzeichen trennen"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "AHCI Link Power Management (ALPM) für SATA-Festplatten:\n"
@@ -206,6 +211,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Grafik"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Min./Max./Turbo-Frequenz für Intel-GPU setzen.\n"
@@ -267,6 +273,7 @@ msgstr ""
 "(*) übernimmt BIOS-ASPM-Standard (empfohlen)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "Runtime Power Management für PCIe-Bus-Geräte"
 
@@ -328,6 +335,7 @@ msgstr ""
 "aktiv, passiv, geführt"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "CPU-Frequenz-Skalierungs-Governor wählen.\n"
@@ -348,6 +356,7 @@ msgstr ""
 "- Informieren Sie sich vor der Änderung des Governors über Vor- und Nachteile"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Min./Max.-Frequenz für den Skalierungs-Governor festlegen.\n"
@@ -359,6 +368,7 @@ msgstr ""
 "MAX_PERF_ON_AC/BAT"
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Intel-CPU Energie-/Leistungsrichtlinie HWP.EPP und EPB festlegen:\n"
@@ -372,6 +382,7 @@ msgstr ""
 "- Wenn HWP.EPP verfügbar ist, wird EPB nicht gesetzt"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Intel-CPU P-State-Leistung festlegen: 0..100 (%).\n"
@@ -380,6 +391,7 @@ msgstr ""
 "Erfordert intel_pstate oder intel_cpufreq und Intel Core i ab 2. Gen"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "CPU-\"Turbo Boost\" (Intel) oder \"Turbo Core\" (AMD) aktivieren/"
@@ -415,6 +427,7 @@ msgstr ""
 "ACHTUNG: Nur verwenden, wenn Sie wissen, was Sie tun(!)"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Plattform-Profil wählen:\n"
