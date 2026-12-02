@@ -48,28 +48,28 @@ def edit_list(self: Gtk.Button, window: Gtk.Window):
         notebookgrid.set_row_homogeneous(True)
         notebookgrid.set_column_spacing(12)
 
-        configlabel = Gtk.Label(label='Config', halign=Gtk.Align.START)
+        configheaderlabel = Gtk.Label(label='Config', halign=Gtk.Align.START)
         valuelabel = Gtk.Label(label='Value', halign=Gtk.Align.START)
         keeplabel = Gtk.Label(label='Hardware default', halign=Gtk.Align.START)
 
         diskcontrols = OrderedDict()
         diskkeeps = OrderedDict()
         for row, (configid, values) in enumerate(configranges.items(), start=1):
-            configlabel = Gtk.Label(label=configid, halign=Gtk.Align.START)
+            settinglabel = Gtk.Label(label=configid, halign=Gtk.Align.START)
             if configid == 'DISK_IOSCHED':
                 configwidget = create_selectbox(values, defaultvalues[configid])
             else:
                 configwidget = create_spinbutton(values, int(defaultvalues[configid]))
             keepwidget = create_keep(configwidget, keepvalues[configid])
 
-            notebookgrid.attach(configlabel, 1, row, 1, 1)
+            notebookgrid.attach(settinglabel, 1, row, 1, 1)
             notebookgrid.attach(configwidget, 2, row, 1, 1)
             notebookgrid.attach(keepwidget, 3, row, 1, 1)
             diskcontrols[configid] = configwidget
             diskkeeps[configid] = keepwidget
 
         notebookgrid.attach(Gtk.Label(' '), 0, 0, 1, 1)
-        notebookgrid.attach(configlabel, 1, 0, 1, 1)
+        notebookgrid.attach(configheaderlabel, 1, 0, 1, 1)
         notebookgrid.attach(valuelabel, 2, 0, 1, 1)
         notebookgrid.attach(keeplabel, 3, 0, 1, 1)
         notebookgrid.attach(Gtk.Label(' '), 4, 0, 1, 1)
