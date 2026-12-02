@@ -2,13 +2,6 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    sodipodi:docname="OnBAT.svg"
    inkscape:export-filename="/home/sam/dev/RESOURCES/gnome-icon-theme-symbolic/src/gnome-stencils.png"
    inkscape:export-xdpi="90"
@@ -16,8 +9,15 @@
    height="16"
    id="svg7384"
    version="1.1"
-   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
-   width="16.000196">
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="16.000196"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
   <metadata
      id="metadata90">
     <rdf:RDF>
@@ -36,8 +36,8 @@
      bordercolor="#666666"
      borderopacity="1"
      inkscape:current-layer="layer9"
-     inkscape:cx="86.66287"
-     inkscape:cy="8"
+     inkscape:cx="25.031251"
+     inkscape:cy="10.265625"
      gridtolerance="10"
      inkscape:guide-bbox="true"
      guidetolerance="10"
@@ -59,12 +59,15 @@
      inkscape:snap-nodes="true"
      inkscape:snap-others="false"
      inkscape:snap-to-guides="true"
-     inkscape:window-height="1391"
+     inkscape:window-height="1387"
      inkscape:window-maximized="1"
-     inkscape:window-width="3440"
+     inkscape:window-width="5120"
      inkscape:window-x="0"
      inkscape:window-y="25"
-     inkscape:zoom="11.313708">
+     inkscape:zoom="63.999997"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
     <inkscape:grid
        dotted="false"
        empspacing="4"
@@ -76,7 +79,8 @@
        spacingx="1"
        spacingy="1"
        type="xygrid"
-       visible="true" />
+       visible="true"
+       units="px" />
     <inkscape:grid
        color="#000000"
        dotted="true"
@@ -92,7 +96,8 @@
        spacingx="0.5"
        spacingy="0.5"
        type="xygrid"
-       visible="true" />
+       visible="true"
+       units="px" />
   </sodipodi:namedview>
   <title
      id="title9167">elementary Symbolic Icon Theme</title>
@@ -111,11 +116,10 @@
        inkscape:connector-curvature="0"
        transform="translate(313.0002,-562)" />
     <path
-       style="fill:#5aa02c"
-       d="M 2.0586989,10.813762 C 2.028895,10.736094 2.00451,9.4476535 2.00451,7.9505606 c 0,-2.1995899 0.023287,-2.7413132 0.1213367,-2.8226876 0.085666,-0.071096 0.8067432,-0.093766 2.4527766,-0.077114 l 2.33144,0.023587 0,2.9168155 0,2.9168158 -2.3985878,0.0235 c -2.1295235,0.02086 -2.4046664,0.0077 -2.4527766,-0.117714 z"
+       style="fill:#5aa02c;stroke-width:1.10155"
+       d="m 315.07046,-551.18624 c -0.0362,-0.0777 -0.0658,-1.36611 -0.0658,-2.8632 0,-2.19959 0.0283,-2.74131 0.14723,-2.82269 0.10395,-0.0711 0.97891,-0.0938 2.97621,-0.0771 l 2.82899,0.0236 v 2.91681 2.91682 l -2.91046,0.0235 c -2.58398,0.0209 -2.91784,0.008 -2.97622,-0.11772 z"
        id="path3524"
-       inkscape:connector-curvature="0"
-       transform="translate(313.0002,-562)" />
+       inkscape:connector-curvature="0" />
   </g>
   <g
      inkscape:groupmode="layer"
