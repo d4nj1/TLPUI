@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:05+0100\n"
-"PO-Revision-Date: 2026-12-02 20:54+0000\n"
-"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/id/>\n"
 "Language: id_ID\n"
@@ -61,6 +61,7 @@ msgstr ""
 "Hint: use in conjunction with TLP_DEFAULT_MODE=BAT for BAT settings on AC"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Power supply class to ignore when determining operation mode: AC, BAT.\n"
@@ -75,6 +76,7 @@ msgid "SOUND_POWER_SAVE__GROUP_DESCRIPTION"
 msgstr "Hidupkan penghematan daya untuk perangkat Intel HDA, AC97"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr "Matikan juga pengendali (hanya untuk HDA controller)"
 
@@ -83,6 +85,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Diska"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Moda laptop yang kedua harus menunggu hingga diska menjadi diam sebelum "
@@ -134,12 +137,14 @@ msgstr ""
 "(lihat 'man hdparm' untuk rinciannya)"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Pilih io scheduler untuk perangkat diska: noop/deadline/cfq (asali: cfq)\n"
 "Pisahkan nilai untuk banyak perangkat menggunakan spasi"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "SATA aggressive link power management (ALPM): min_power, medium_power, "
@@ -189,6 +194,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Grafik"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Set the min/max/turbo frequency for the Intel GPU.\n"
@@ -246,6 +252,7 @@ msgid "PCIE_ASPM__GROUP_DESCRIPTION"
 msgstr "PCI Express Active State Power Management (PCIe ASPM)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "Runtime Power Management untuk perangkat bus PCI(e)"
 
@@ -307,6 +314,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Pilih frekuensi alat pengatur scaling CPU: ondemand/powersave/performance/"
@@ -320,6 +328,7 @@ msgstr ""
 "apa yang Anda lakukan"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Tetapkan frekuensi min/max yang tersedia untuk alat pengatur scaling.\n"
@@ -328,6 +337,7 @@ msgstr ""
 "bagian \"Processor\""
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Set Intel CPU energy/performance policies HWP.EPP and EPB:\n"
@@ -341,6 +351,7 @@ msgstr ""
 "- When HWP.EPP is available, EPB is not set"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Tetapkan kinerja Intel P-state: 0..100 (%)\n"
@@ -349,6 +360,7 @@ msgstr ""
 "Membutuhkan prosesor Intel Core i dengan driver intel_pstate"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Tetapkan fitur \"turbo boost\" CPU.\n"
@@ -388,6 +400,7 @@ msgstr ""
 "lakukan"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Select platform profile:\n"
