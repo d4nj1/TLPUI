@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 14:59+0100\n"
-"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"PO-Revision-Date: 2026-12-09 16:15+0000\n"
 "Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/de/>\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: _\n"
@@ -113,7 +113,7 @@ msgstr "Werte für verschmutzte Seiten (Timeouts in Sekunden)"
 #: configschema.yaml.h:14
 msgid "DISK_DEVICES__ID_DESCRIPTION"
 msgstr ""
-"Festplatten-Geräte festlegen, auf die die folgenden DISK/AHCI_RUNTIME-"
+"Festplatten-Geräte festlegen, auf welche die folgenden DISK/AHCI_RUNTIME-"
 "Parameter angewendet werden.\n"
 "Mehrere Geräte mit Leerzeichen trennen.\n"
 "Geräte können auch nach Festplatten-ID angegeben werden (Abfrage mit: tlp "
@@ -122,12 +122,13 @@ msgstr ""
 #: configschema.yaml.h:15
 msgid "DISK_APM_LEVEL__GROUP_DESCRIPTION"
 msgstr ""
-"Festplatten-Advanced-Power-Management-Level: 1..254, 255 (max. Sparmodus, "
-"min., aus)\n"
+"Festplatten-Advanced-Power-Management-Level: 1..254, 255 (max sparen, min, "
+"aus)\n"
 "Level 1..127 können die Platte abschalten; 255 ist auf den meisten "
 "Laufwerken zulässig.\n"
 "Mehrere Werte für mehrere Platten mit Leerzeichen trennen. Der Sonderwert "
-"'keep' belässt die Hardware-Standardeinstellung"
+"'keep'\n"
+"belässt die Hardware-Standardeinstellung"
 
 #: configschema.yaml.h:16
 msgid "DISK_APM_CLASS_DENYLIST__ID_DESCRIPTION"
@@ -255,7 +256,7 @@ msgstr "Netzwerk"
 
 #: configschema.yaml.h:33
 msgid "WIFI_PWR__GROUP_DESCRIPTION"
-msgstr "WLAN-Energiesparmodus"
+msgstr "Wi-Fi Energiesparmodus"
 
 #: configschema.yaml.h:34
 msgid "WOL_DISABLE__ID_DESCRIPTION"
@@ -263,7 +264,7 @@ msgstr "Wake-on-LAN deaktivieren"
 
 #: configschema.yaml.h:35
 msgid "PCIe__CATEGORY_TITLE"
-msgstr "PCIe"
+msgstr "PCIe Geräte"
 
 #: configschema.yaml.h:36
 msgid "PCIE_ASPM__GROUP_DESCRIPTION"
@@ -273,9 +274,10 @@ msgstr ""
 "(*) übernimmt BIOS-ASPM-Standard (empfohlen)"
 
 #: configschema.yaml.h:37
-#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
-msgstr "Runtime Power Management für PCIe-Bus-Geräte"
+msgstr ""
+"Energiesparmodus PCIe-Bus-Geräte (Laufzeit Energie Management):\n"
+"on=deaktivieren, auto=aktivieren"
 
 #: configschema.yaml.h:38
 msgid "RUNTIME_PM_BLACKLIST__ID_DESCRIPTION"
@@ -335,18 +337,18 @@ msgstr ""
 "aktiv, passiv, geführt"
 
 #: configschema.yaml.h:45
-#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "CPU-Frequenz-Skalierungs-Governor wählen.\n"
-"Intel-Prozessor mit intel_pstate-Treiber:\n"
-"- Leistung, Energiesparen(*).\n"
-"Intel-Prozessor mit intel_cpufreq-Treiber (aka intel_pstate passiv):\n"
-"- konservativ, ondemand, benutzerdefiniert, Energiesparen, Leistung, "
-"schedutil(*).\n"
-"Intel und andere mit acpi-cpufreq-Treiber:\n"
-"- konservativ, ondemand(*), benutzerdefiniert, Energiesparen, Leistung, "
-"schedutil(*).\n"
+"Intel-Prozessoren mit intel_pstate oder AMD-Prozessoren mit amd-pstate in "
+"activem Modus:\n"
+"- performance (Leistung), powersave(*) (Energiesparen).\n"
+"Intel-Prozessoren mit intel_pstate in passivem Modus (intel_cpufreq), AMD-"
+"Prozessoren\n"
+"mit amd-pstate in activem Modus oder geführtem Modus, sowie Prozessoren mit "
+"acpi-cpufreq:\n"
+"- conservative, ondemand(*), userspace, powersave, performance, schedutil(*)"
+".\n"
 "Mit tlp-stat -p den aktiven Treiber und verfügbare Governors anzeigen.\n"
 "Wichtig:\n"
 "- Mit (*) gekennzeichnete Governors sind für fast alle Workloads "
@@ -368,18 +370,18 @@ msgstr ""
 "MAX_PERF_ON_AC/BAT"
 
 #: configschema.yaml.h:47
-#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Intel-CPU Energie-/Leistungsrichtlinie HWP.EPP und EPB festlegen:\n"
-"- Leistung, ausgewogene Leistung, Standard, ausgewogene Energie, Energie.\n"
+"- performance, balance_performance, default, balance_power, power.\n"
 "Werte sind aufsteigend nach Energieeinsparung sortiert.\n"
 "Hinweise:\n"
-"- HWP.EPP: Kernel 4.10, intel_pstate-Skalierung und Intel Core i 6. Gen. "
-"oder neuer nötig\n"
-"- EPB: Kernel 5.2 oder Modul msr und x86_energy_perf_policy aus linux-tools, "
-"intel_pstate oder intel_cpufreq und Intel Core i 2. Gen. oder neuer nötig\n"
-"- Wenn HWP.EPP verfügbar ist, wird EPB nicht gesetzt"
+"- Intel EPP: Intel Core i 6th gen. oder neuer mit intel_pstate\n"
+"- Intel EPB: Intel Core i 2nd gen. oder neuer mit intel_pstate\n"
+"- EPP und EPB schließen sich gegenseitig aus ; TLP aktiviert nur die "
+"verfügbare Option\n"
+"- AMD EPP: Zen 2 oder neuer mit amd-pstate in activem Modus (amd-pstate-epp)"
+", kernel 6.3 oder neuer"
 
 #: configschema.yaml.h:48
 #, fuzzy
@@ -409,7 +411,8 @@ msgstr ""
 #: configschema.yaml.h:51
 msgid "SCHED_POWERSAVE__GROUP_DESCRIPTION"
 msgstr ""
-"Anzahl der verwendeten CPU-Kerne/Hyper-Threads bei geringer Last minimieren"
+"Minimiere die Anzahl der verwendeten Prozessor-Kerne/Hyper-Threads bei "
+"geringer Last"
 
 #: configschema.yaml.h:52
 msgid "NMI_WATCHDOG__ID_DESCRIPTION"
@@ -427,14 +430,12 @@ msgstr ""
 "ACHTUNG: Nur verwenden, wenn Sie wissen, was Sie tun(!)"
 
 #: configschema.yaml.h:54
-#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Plattform-Profil wählen:\n"
 "- Leistung, ausgewogen, Energiesparen.\n"
-"Steuert Systembetriebsmerkmale bzgl. Energie/Leistung,\n"
-"Wärme und Lüfterdrehzahl. Werte in aufsteigender Reihenfolge nach "
-"Energiesparen.\n"
+"Steuert Systembetriebsmerkmale bzgl. Energie/Leistung, Wärme und "
+"Lüfterdrehzahl. Werte in aufsteigender Reihenfolge nach Energiesparen.\n"
 "Hinweis: Mit tlp-stat -p Verfügbarkeit und weitere Profile prüfen, z.B.: "
 "balanced-performance, quiet, cool"
 
@@ -528,8 +529,8 @@ msgstr "USB-Autosuspend-Funktion"
 #: configschema.yaml.h:72
 msgid "USB_BLACKLIST__ID_DESCRIPTION"
 msgstr ""
-"Geräte aus folgender Liste sind vom Autosuspend ausgeschlossen\n"
-"(mit Leerzeichen trennen). Mit lsusb die IDs ermitteln.\n"
+"Geräte aus folgender Liste sind vom Energiesparmodus ausgeschlossen\n"
+"(mit Leerzeichen trennen). Mit lsusb die ids ermitteln.\n"
 "Hinweis: Eingabegeräte (usbhid) werden automatisch ausgeschlossen"
 
 #: configschema.yaml.h:73
@@ -553,8 +554,8 @@ msgstr ""
 #: configschema.yaml.h:77
 msgid "USB_WHITELIST__ID_DESCRIPTION"
 msgstr ""
-"Aufgelistete Geräte in Autosuspend aufnehmen, auch wenn sie bereits vom "
-"Treiber oder von WWAN-Blacklists ausgeschlossen sind (mit Leerzeichen "
+"Aufgelistete Geräte in Energiesparmodus aufnehmen, auch wenn sie bereits\n"
+"vom Treiber oder von WWAN-Blacklists ausgeschlossen sind (mit Leerzeichen "
 "trennen).\n"
 "Mit lsusb die IDs ermitteln"
 
@@ -601,8 +602,9 @@ msgstr ""
 msgid "USB_ALLOWLIST__ID_DESCRIPTION"
 msgstr ""
 "USB-Autosuspend für aufgelistete Geräte erlauben, auch wenn sie bereits "
-"denylistet oder oben ausgeschlossen sind (mit Leerzeichen trennen). Mit "
-"lsusb die IDs ermitteln"
+"denylistet oder\n"
+"oben ausgeschlossen sind (mit Leerzeichen trennen). Mit lsusb die IDs "
+"ermitteln"
 
 #: configschema.yaml.h:85
 msgid "USB_AUTOSUSPEND_DISABLE_ON_SHUTDOWN__ID_DESCRIPTION"
@@ -693,4 +695,16 @@ msgstr ""
 
 #: configschema.yaml.h:6
 msgid "TLP_AUTO_SWITCH__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:64
+msgid "DEVICES_ON_PRF__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:65
+msgid "DEVICES_ON_BAL__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:66
+msgid "DEVICES_ON_SAV__GROUP_DESCRIPTION"
 msgstr ""
