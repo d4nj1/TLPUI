@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:04+0100\n"
-"PO-Revision-Date: 2026-12-03 21:51+0000\n"
-"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-09 15:46+0000\n"
+"Last-Translator: Anonymous <anonymous@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/tlpui/"
 "configdescriptions/fr/>\n"
 "Language: fr_FR\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: _\n"
@@ -772,4 +772,16 @@ msgstr ""
 
 #: configschema.yaml.h:6
 msgid "TLP_AUTO_SWITCH__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:64
+msgid "DEVICES_ON_PRF__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:65
+msgid "DEVICES_ON_BAL__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:66
+msgid "DEVICES_ON_SAV__GROUP_DESCRIPTION"
 msgstr ""
