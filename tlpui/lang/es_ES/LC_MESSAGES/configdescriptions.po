@@ -3,15 +3,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2025-02-19 15:04+0100\n"
-"PO-Revision-Date: 2025-02-19 15:04+0100\n"
-"Last-Translator: micrococo\n"
-"Language-Team: Spanish\n"
-"Language: es\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/tlpui/"
+"configdescriptions/es/>\n"
+"Language: es_ES\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: _\n"
@@ -62,6 +63,7 @@ msgstr ""
 "Nota: usar junto a TLP_DEFAULT_MODE=BAT para configuraciones de BAT en AC"
 
 #: configschema.yaml.h:7
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Seconds laptop mode has to wait after the disk goes idle before doing a sync"
@@ -76,6 +78,7 @@ msgstr ""
 "Habilitar el ahorro de energía del audio para dispositivos Intel HDA, AC97"
 
 #: configschema.yaml.h:10
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr "Deshabilitar también el controlador (solo HDA)"
 
@@ -84,6 +87,7 @@ msgid "Disks__CATEGORY_TITLE"
 msgstr "Discos"
 
 #: configschema.yaml.h:12
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "Segundos que debe esperar el modo portátil cuando el disco pasa a "
@@ -134,6 +138,7 @@ msgstr ""
 "(vea 'man hdparm' para los detalles)"
 
 #: configschema.yaml.h:18
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Elija el planificador de E/S para los dispositivos de disco: noop/deadline/"
@@ -141,6 +146,7 @@ msgstr ""
 "Separe los valores para varios dispositivos con espacios"
 
 #: configschema.yaml.h:19
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "Gestión agresiva del enlace de alimentación SATA (ALPM): min_power, "
@@ -191,6 +197,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Gráficos"
 
 #: configschema.yaml.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Establece la frecuencia mínima/máxima disponible para el regulador de "
@@ -252,6 +259,7 @@ msgid "PCIE_ASPM__GROUP_DESCRIPTION"
 msgstr "Gestión de energía de estado activo de PCI Express (PCIe ASPM)"
 
 #: configschema.yaml.h:37
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr ""
 "Gestión de energía en tiempo de ejecución para dispositivos del bus PCI(e)"
@@ -307,6 +315,7 @@ msgid "Processor__CATEGORY_TITLE"
 msgstr "Procesador"
 
 #: configschema.yaml.h:44
+#, fuzzy
 msgid "CPU_DRIVER_OPMODE__GROUP_DESCRIPTION"
 msgstr ""
 "Select a CPU scaling driver operation mode.\n"
@@ -315,6 +324,7 @@ msgstr ""
 "active, passive, guided"
 
 #: configschema.yaml.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Elija un regulador de escala de la frecuencia de la CPU: ondemand/powersave/"
@@ -328,6 +338,7 @@ msgstr ""
 "saber lo que está haciendo"
 
 #: configschema.yaml.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Establece la frecuencia mínima/máxima disponible para el regulador de "
@@ -336,6 +347,7 @@ msgstr ""
 "frecuencias disponibles vea la salida de 'tlp-stat', sección \"Procesador\""
 
 #: configschema.yaml.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Establece el rendimiento de la CPU frente a la política de ahorro de "
@@ -343,6 +355,7 @@ msgstr ""
 "tools"
 
 #: configschema.yaml.h:48
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Establece el rendimiento de Intel P-state: 0..100 (%)\n"
@@ -352,6 +365,7 @@ msgstr ""
 "Requiere un procesador Intel Core i con el controlador intel_pstate"
 
 #: configschema.yaml.h:49
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Establece la función \"turbo boost\" de la CPU.\n"
@@ -391,6 +405,7 @@ msgstr ""
 "PRECAUCIÓN: ¡use esto solo si entiende perfectamente lo que está haciendo"
 
 #: configschema.yaml.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Select platform profile:\n"
@@ -634,3 +649,19 @@ msgstr "Battery feature drivers: 0=disable, 1=enable"
 #~ "Establece el rendimiento de la CPU frente a la política de ahorro de "
 #~ "energíaRequiere el módulo msr del kernel y x86_energy_perf_policy de "
 #~ "linux-tools"
+
+#: configschema.yaml.h:3
+msgid "TLP_DISABLE_DEFAULTS__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:30
+msgid "INTEL_GPU_POWER_PROFILE__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:7
+msgid "TLP_PROFILE__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:6
+msgid "TLP_AUTO_SWITCH__ID_DESCRIPTION"
+msgstr ""

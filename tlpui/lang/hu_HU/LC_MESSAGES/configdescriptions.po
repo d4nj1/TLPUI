@@ -2,15 +2,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: TLPUI\n"
 "POT-Creation-Date: 2023-12-24 13:45+0100\n"
-"PO-Revision-Date: 2025-10-29 12:07+0100\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: hu\n"
+"PO-Revision-Date: 2026-12-03 21:51+0000\n"
+"Last-Translator: Daniel <d4nj1@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Hungarian <https://hosted.weblate.org/projects/tlpui/"
+"configdescriptions/hu/>\n"
+"Language: hu_HU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-KeywordsList: _\n"
@@ -51,6 +52,7 @@ msgstr ""
 "beállításokhoz AC-n"
 
 #: configschema.json.h:6
+#, fuzzy
 msgid "TLP_PS_IGNORE__ID_DESCRIPTION"
 msgstr ""
 "Az üzemmód meghatározásakor figyelmen kívül hagyandó tápegységosztályok: AC, "
@@ -74,16 +76,19 @@ msgstr ""
 "A PulseAudio nélküli rendszerek 10-et igényelhetnek"
 
 #: configschema.json.h:9
+#, fuzzy
 msgid "SOUND_POWER_SAVE_CONTROLLER__ID_DESCRIPTION"
 msgstr ""
 "Vezérlő letiltása is (csak HDA): I/N.\n"
-"Megjegyzés: csak akkor érvényes, ha a SOUND_POWER_SAVE_ON_AC/BAT aktiválva van"
+"Megjegyzés: csak akkor érvényes, ha a SOUND_POWER_SAVE_ON_AC/BAT aktiválva "
+"van"
 
 #: configschema.json.h:10
 msgid "Disks__CATEGORY_TITLE"
 msgstr "Lemezek"
 
 #: configschema.json.h:11
+#, fuzzy
 msgid "DISK_IDLE_SECS__GROUP_DESCRIPTION"
 msgstr ""
 "A másodperces laptop módnak várnia kell, miután a lemez tétlen lesz, mielőtt "
@@ -121,8 +126,8 @@ msgstr ""
 "Válasszon el több osztályt szóközökkel.\n"
 "VIGYÁZAT: Előfordulhat, hogy az USB és IEEE1394 lemezek csatlakoztatása "
 "sikertelen, vagy az adatok megsérülhetnek, ha az APM engedélyezve van.\n"
-"Legyen óvatos, és győződjön meg róla, hogy minden érintett adathordozóról van "
-"biztonsági másolat, mielőtt eltávolítja az „usb” vagy „ieee1394” fájlt a "
+"Legyen óvatos, és győződjön meg róla, hogy minden érintett adathordozóról "
+"van biztonsági másolat, mielőtt eltávolítja az „usb” vagy „ieee1394” fájlt a "
 "tiltólistáról (!)"
 
 #: configschema.json.h:16
@@ -135,6 +140,7 @@ msgstr ""
 "(a részletekért lásd a „man hdparm” részt)"
 
 #: configschema.json.h:17
+#, fuzzy
 msgid "DISK_IOSCHED__ID_DESCRIPTION"
 msgstr ""
 "Válassza ki az io ütemezőt a lemezeszközökhöz: noop/deadline/cfq "
@@ -142,6 +148,7 @@ msgstr ""
 "Több eszköz esetén különítse el az értékeket szóközökkel"
 
 #: configschema.json.h:18
+#, fuzzy
 msgid "SATA_LINKPWR__GROUP_DESCRIPTION"
 msgstr ""
 "AHCI link energiagazdálkodás (ALPM) SATA lemezekhez:\n"
@@ -152,7 +159,8 @@ msgstr ""
 #: configschema.json.h:19
 msgid "SATA_LINKPWR_DENYLIST__ID_DESCRIPTION"
 msgstr ""
-"A SATA-hivatkozások kizárása az AHCI-kapcsolati energiagazdálkodásból (ALPM).\n"
+"A SATA-hivatkozások kizárása az AHCI-kapcsolati energiagazdálkodásból (ALPM)"
+".\n"
 "A SATA hivatkozásokat a gazdagép határozza meg. Lásd a kimenetet\n"
 "tlp-stat -d a gazdagép meghatározásához; a formátum \"hostX\".\n"
 "Válasszon el több gazdagépet szóközökkel"
@@ -166,11 +174,11 @@ msgstr ""
 #: configschema.json.h:21
 msgid "AHCI_RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr ""
-"Futásidejű energiagazdálkodás NVMe, SATA, ATA és USB lemezekhez, valamint SATA "
-"portokhoz:\n"
+"Futásidejű energiagazdálkodás NVMe, SATA, ATA és USB lemezekhez, valamint "
+"SATA portokhoz:\n"
 "- be=letiltás, auto=engedélyezés.\n"
-"Megjegyzés: A SATA-vezérlők PCIe-busz-eszközök, és lejjebb a RUNTIME_PM kezeli "
-"őket"
+"Megjegyzés: A SATA-vezérlők PCIe-busz-eszközök, és lejjebb a RUNTIME_PM "
+"kezeli őket"
 
 #: configschema.json.h:22
 msgid "AHCI_RUNTIME_PM_TIMEOUT__ID_DESCRIPTION"
@@ -179,8 +187,10 @@ msgstr "Másodpercnyi inaktivitás a lemez felfüggesztése előtt"
 #: configschema.json.h:23
 msgid "BAY_POWEROFF__GROUP_DESCRIPTION"
 msgstr ""
-"Az UltraBay/MediaBay optikai meghajtó kikapcsolása: 0=letilt, 1=engedélyezés.\n"
-"A hajtás a kilökőkar elengedésével (és visszahelyezésével) újra bekapcsolható\n"
+"Az UltraBay/MediaBay optikai meghajtó kikapcsolása: 0=letilt, "
+"1=engedélyezés.\n"
+"A hajtás a kilökőkar elengedésével (és visszahelyezésével) újra "
+"bekapcsolható\n"
 "vagy újabb modelleken a lemezkiadó gomb megnyomásával.\n"
 "Megjegyzés: Az UltraBay/MediaBay merevlemezt soha nem kapcsolják ki"
 
@@ -203,6 +213,7 @@ msgid "Graphics__CATEGORY_TITLE"
 msgstr "Videokártya"
 
 #: configschema.json.h:27
+#, fuzzy
 msgid "INTEL_GPU_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be az Intel GPU min/max/turbó frekvenciáját.\n"
@@ -221,8 +232,8 @@ msgstr ""
 #: configschema.json.h:29
 msgid "RADEON_DPM_STATE__GROUP_DESCRIPTION"
 msgstr ""
-"Dinamikus energiagazdálkodási módszer (DPM): kiegyensúlyozott, akkumulátoros, "
-"teljesítmény.\n"
+"Dinamikus energiagazdálkodási módszer (DPM): kiegyensúlyozott, "
+"akkumulátoros, teljesítmény.\n"
 "Megjegyzés: csak radeon illesztőprogram"
 
 #: configschema.json.h:30
@@ -256,6 +267,7 @@ msgstr ""
 "(*) megtartja a BIOS ASPM alapértelmezett beállításait (ajánlott)"
 
 #: configschema.json.h:36
+#, fuzzy
 msgid "RUNTIME_PM__GROUP_DESCRIPTION"
 msgstr "Futásidejű energiagazdálkodás PCIe busz eszközökhöz"
 
@@ -283,8 +295,8 @@ msgstr ""
 #: configschema.json.h:39
 msgid "RUNTIME_PM_DEVICE__GROUP_DESCRIPTION"
 msgstr ""
-"A Runtime PM végleges engedélyezése/letiltása a felsorolt ​​PCIe-eszközcímeknél "
-"(az áramforrástól függetlenül).\n"
+"A Runtime PM végleges engedélyezése/letiltása a felsorolt ​​PCIe-"
+"eszközcímeknél (az áramforrástól függetlenül).\n"
 "Ez elsőbbséget élvez az összes korábbi futásidejű PM beállítással szemben. A "
 "több címet szóközzel válassza el.\n"
 "Használja az lspci-t a címek lekéréséhez (1. oszlop)"
@@ -298,13 +310,14 @@ msgstr ""
 msgid "RUNTIME_PM_BLACKLIST__ID_DESCRIPTION"
 msgstr ""
 "A következő listában szereplő PCI(e) eszközcímek kizárása a Runtime PM-ből\n"
-"(szóközökkel elválasztva). Használja az lspci-t a címek lekéréséhez (1. oszlop)"
+"(szóközökkel elválasztva). Használja az lspci-t a címek lekéréséhez (1. "
+"oszlop)"
 
 #: configschema.json.h:42
 msgid "RUNTIME_PM_DRIVER_BLACKLIST__ID_DESCRIPTION"
 msgstr ""
-"A felsorolt ​​illesztőprogramokhoz rendelt PCI(e) eszközök kizárása a Runtime PM-"
-"ből\n"
+"A felsorolt ​​illesztőprogramokhoz rendelt PCI(e) eszközök kizárása a Runtime "
+"PM-ből\n"
 "(meg kell akadályoznia a hibrid grafika különálló részének véletlen "
 "bekapcsolását).\n"
 "Az alapértelmezett \"radeon nouveau\"; használja a \"\" gombot a funkció "
@@ -324,6 +337,7 @@ msgstr ""
 "aktív, passzív, irányított"
 
 #: configschema.json.h:45
+#, fuzzy
 msgid "CPU_SCALING_GOVERNOR__GROUP_DESCRIPTION"
 msgstr ""
 "Válasszon ki egy CPU-frekvencia-skálázási szabályozót.\n"
@@ -333,7 +347,8 @@ msgstr ""
 "mód):\n"
 "- konzervatív, ondemand, userspace, powersave, teljesítmény, schedutil(*).\n"
 "Intel és más processzormárkák acpi-cpufreq illesztőprogrammal:\n"
-"- konzervatív, ondemand(*), userspace, powersave, teljesítmény, schedutil(*).\n"
+"- konzervatív, ondemand(*), userspace, powersave, teljesítmény, schedutil(*)"
+".\n"
 "Használja a tlp-stat -p parancsot az aktív illesztőprogram és az elérhető "
 "kormányzók megjelenítéséhez.\n"
 "Fontos:\n"
@@ -345,6 +360,7 @@ msgstr ""
 "megváltoztatja a szabályozót"
 
 #: configschema.json.h:46
+#, fuzzy
 msgid "CPU_SCALING_FREQ__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be a skálázási szabályozóhoz elérhető min/max frekvenciát.\n"
@@ -356,6 +372,7 @@ msgstr ""
 "helyette használja a CPU_MIN/MAX_PERF_ON_AC/BAT értéket"
 
 #: configschema.json.h:47
+#, fuzzy
 msgid "CPU_ENERGY_PERF_POLICY__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be az Intel CPU energia/teljesítmény házirendjét HWP.EPP és EPB:\n"
@@ -365,8 +382,8 @@ msgstr ""
 "- HWP.EPP: 4.10-es kernel, intel_pstate skálázási illesztőprogram és Intel "
 "Core i 6. generáció szükséges. vagy újabb CPU\n"
 "- EPB: kernel 5.2 vagy msr modul és x86_energy_perf_policy szükséges a linux-"
-"tools-tól, intel_pstate vagy intel_cpufreq skálázási illesztőprogram és Intel "
-"Core i 2nd gen. vagy újabb CPU\n"
+"tools-tól, intel_pstate vagy intel_cpufreq skálázási illesztőprogram és "
+"Intel Core i 2nd gen. vagy újabb CPU\n"
 "- Ha elérhető a HWP.EPP, az EPB nincs beállítva"
 
 #: configschema.json.h:48
@@ -379,6 +396,7 @@ msgstr ""
 "Megjegyzés: Intel Skylake vagy újabb CPU és kernel >= 4.10 szükséges"
 
 #: configschema.json.h:49
+#, fuzzy
 msgid "CPU_PERF__GROUP_DESCRIPTION"
 msgstr ""
 "Intel CPU P-állapot teljesítményének beállítása: 0..100 (%).\n"
@@ -390,6 +408,7 @@ msgstr ""
 "újabb CPU"
 
 #: configschema.json.h:50
+#, fuzzy
 msgid "CPU_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be a CPU „turbo boost” (Intel) vagy „turbo core” (AMD) funkciót:\n"
@@ -401,8 +420,8 @@ msgid "CPU_HWP_DYN_BOOST__GROUP_DESCRIPTION"
 msgstr ""
 "Állítsa be az Intel CPU HWP dinamikus boost funkcióját:\n"
 "- 0=letiltás, 1=engedélyezés.\n"
-"Intel_pstate skálázási illesztőprogramot igényel „aktív” módban és Intel Core "
-"i 6th gen. vagy újabb CPU"
+"Intel_pstate skálázási illesztőprogramot igényel „aktív” módban és Intel "
+"Core i 6th gen. vagy újabb CPU"
 
 #: configschema.json.h:52
 msgid "SCHED_POWERSAVE__GROUP_DESCRIPTION"
@@ -416,6 +435,7 @@ msgstr ""
 "off: energiát takarít meg, be: csak kernel hibakereséshez"
 
 #: configschema.json.h:54
+#, fuzzy
 msgid "PLATFORM_PROFILE__GROUP_DESCRIPTION"
 msgstr ""
 "Platformprofil kiválasztása:\n"
@@ -436,10 +456,10 @@ msgstr ""
 "mély: Felfüggesztés a RAM-ra – az egész rendszer alacsony fogyasztású "
 "állapotba kerül, kivéve a memóriát, ami általában nagyobb megtakarítást "
 "eredményez, mint az s2idle\n"
-"VIGYÁZAT: A felfüggesztési mód megváltoztatása a rendszer instabilitásához és "
-"akár adatvesztéshez is vezethet. Ami a különböző módok elérhetőségét illeti a "
-"rendszeren, ellenőrizze a tlp-stat -s kimenetét. Ha nem biztos benne, maradjon "
-"a rendszer alapértelmezésénél, és ne engedélyezze ezt"
+"VIGYÁZAT: A felfüggesztési mód megváltoztatása a rendszer instabilitásához "
+"és akár adatvesztéshez is vezethet. Ami a különböző módok elérhetőségét "
+"illeti a rendszeren, ellenőrizze a tlp-stat -s kimenetét. Ha nem biztos "
+"benne, maradjon a rendszer alapértelmezésénél, és ne engedélyezze ezt"
 
 #: configschema.json.h:56
 msgid "PHC_CONTROLS__ID_DESCRIPTION"
@@ -535,8 +555,8 @@ msgstr "USB automatikus felfüggesztés funkció"
 #: configschema.json.h:74
 msgid "USB_DENYLIST__ID_DESCRIPTION"
 msgstr ""
-"A felsorolt ​​eszközök kizárása az USB automatikus felfüggesztésből (szóközökkel "
-"válassza el).\n"
+"A felsorolt ​​eszközök kizárása az USB automatikus felfüggesztésből "
+"(szóközökkel válassza el).\n"
 "Használja az lsusb-t az azonosítók lekéréséhez.\n"
 "Megjegyzés: a beviteli eszközök (usbhid) és a libsane által támogatott "
 "szkennerek automatikusan kizárásra kerülnek"
@@ -589,7 +609,8 @@ msgstr ""
 
 #: configschema.json.h:82
 msgid "USB_BLACKLIST_BTUSB__ID_DESCRIPTION"
-msgstr "A Bluetooth-eszközök ki vannak zárva az USB automatikus felfüggesztésből"
+msgstr ""
+"A Bluetooth-eszközök ki vannak zárva az USB automatikus felfüggesztésből"
 
 #: configschema.json.h:83
 msgid "USB_BLACKLIST_PHONE__ID_DESCRIPTION"
@@ -643,8 +664,8 @@ msgstr ""
 "- A szállítóspecifikus paraméterérték-tartományokat a tlp-stat -b mutatja\n"
 "- Ha a hardver támogatja az indítási * és * leállítási küszöböt, mindkettőt "
 "meg kell adnia, különben a TLP megtagadja az egyetlen küszöb alkalmazását\n"
-"- Ha a hardver csak a leállítási küszöböt támogatja, állítsa a kezdőértéket 0-"
-"ra\n"
+"- Ha a hardver csak a leállítási küszöböt támogatja, állítsa a kezdőértéket "
+"0-ra\n"
 "\n"
 "BAT0: Elsődleges / Fő / Belső akkumulátor (értékek százalékban)\n"
 "Megjegyzés: használja a BATC, BATT és CMB0 akkumulátorokhoz is"
@@ -671,3 +692,27 @@ msgstr "ThinkPad akkumulátor-illesztőprogramok: 0=letilt, 1=engedélyezés"
 #: configschema.json.h:94
 msgid "TPSMAPI_ENABLE__ID_DESCRIPTION"
 msgstr "ThinkPad akkumulátor-illesztőprogramok: 0=letilt, 1=engedélyezés"
+
+#: configschema.yaml.h:3
+msgid "TLP_DISABLE_DEFAULTS__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:30
+msgid "INTEL_GPU_POWER_PROFILE__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:7
+msgid "TLP_PROFILE__GROUP_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:6
+msgid "TLP_AUTO_SWITCH__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:5
+msgid "TLP_MSG_COLORS__ID_DESCRIPTION"
+msgstr ""
+
+#: configschema.yaml.h:35
+msgid "AMDGPU_ABM_LEVEL__GROUP_DESCRIPTION"
+msgstr ""
